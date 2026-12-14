@@ -1,12 +1,16 @@
 # Atividades de revisão — Técnico em Informática
 
-Onde está cada atividade. Todas ficam na pasta `exercicios/` da matéria. Nenhuma tem gabarito.
+Onde está cada atividade. Cada atividade fica na pasta `exercicios/` da matéria; o estudo para a reclassificação, que junta várias matérias, fica na pasta do 2º ano. Nenhuma tem gabarito.
 
 Como ler o nome do arquivo:
 
 - `Revisao_Ano_…` — revisão do ano todo (Aulas 01 a 20)
 - `Revisao_AulasXX-YY_…` — revisão de um bloco de aulas (`_Quadro` é o conteúdo para o quadro)
 - `Teorica_Conceitos_…` — atividade teórica por conceitos
+
+## Estudo para a Prova de Reclassificação (2º ano)
+
+- [`Estudo_Reclassificacao_2026.md`](2-ano/Estudo_Reclassificacao_2026.md) — **Estudo para a prova de reclassificação 2026** — 35 questões objetivas com explicação, das 7 matérias técnicas (Lógica, SO, Arquitetura, Robótica, HTML/CSS, Programação Web e POO/Java)
 
 ## Lógica de Programação
 
